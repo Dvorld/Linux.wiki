@@ -1,3 +1,1 @@
-home
-about us
-contact
+this is a sidebar
